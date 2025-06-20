@@ -8,6 +8,7 @@ __pycache__/
 *.sqlite3
 /backend/venv/
 /backend/env/
+/backend/virtualenv
 /backend/media/
 /backend/staticfiles/
 .env
